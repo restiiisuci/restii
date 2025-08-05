@@ -28,7 +28,7 @@ class MyDatabaseHelper(context: Context) : SQLiteOpenHelper(context, "user_db", 
         db.execSQL(createUserTable)
 
 
-        //simpan data
+        //simpan dat
         val sampleInssert = """
            INSERT INTO $TABLE_USER ($COLUMN_USERNAME,$COLUMN_PASSWORD)
            VALUES ('admin','1234'),('user','password')
